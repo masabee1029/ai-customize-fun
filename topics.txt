@@ -34,7 +34,7 @@
 済 ClaudeでExcelの作業を楽にする使い方 | Claude | claude-excel
 済 動く円グラフ（ドーナツ）をAIで作る｜割合が回り込むアニメーション | 動くグラフ | ai-animated-donut
 済 Claudeのプロジェクトのカスタム指示の書き方｜コピペで使える例 | Claude | claude-project-instructions-template
-ChatGPTのプロジェクトの使い方｜カスタム指示を仕事ごとに分ける | ChatGPT | chatgpt-projects
+済 ChatGPTのプロジェクトの使い方｜カスタム指示を仕事ごとに分ける | ChatGPT | chatgpt-projects
 Claudeでレポートや資料を要約する使い方 | Claude | claude-report-summary
 ChatGPTのカスタム指示を仕事・ビジネス向けにする例 | ChatGPT | chatgpt-instructions-business
 Claudeのプロジェクトが消えた・使えないときの見直し方 | Claude | claude-projects-trouble
