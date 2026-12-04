@@ -35,7 +35,7 @@
 済 動く円グラフ（ドーナツ）をAIで作る｜割合が回り込むアニメーション | 動くグラフ | ai-animated-donut
 済 Claudeのプロジェクトのカスタム指示の書き方｜コピペで使える例 | Claude | claude-project-instructions-template
 済 ChatGPTのプロジェクトの使い方｜カスタム指示を仕事ごとに分ける | ChatGPT | chatgpt-projects
-Claudeでレポートや資料を要約する使い方 | Claude | claude-report-summary
+済 Claudeでレポートや資料を要約する使い方 | Claude | claude-report-summary
 ChatGPTのカスタム指示を仕事・ビジネス向けにする例 | ChatGPT | chatgpt-instructions-business
 Claudeのプロジェクトが消えた・使えないときの見直し方 | Claude | claude-projects-trouble
 折れ線グラフが描かれていくアニメーションをAIで作る | 動くグラフ | ai-line-draw-animation
