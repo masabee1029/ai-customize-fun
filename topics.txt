@@ -37,7 +37,7 @@
 済 ChatGPTのプロジェクトの使い方｜カスタム指示を仕事ごとに分ける | ChatGPT | chatgpt-projects
 済 Claudeでレポートや資料を要約する使い方 | Claude | claude-report-summary
 済 ChatGPTのカスタム指示を仕事・ビジネス向けにする例 | ChatGPT | chatgpt-instructions-business
-Claudeのプロジェクトが消えた・使えないときの見直し方 | Claude | claude-projects-trouble
+済 Claudeのプロジェクトが消えた・使えないときの見直し方 | Claude | claude-projects-trouble
 折れ線グラフが描かれていくアニメーションをAIで作る | 動くグラフ | ai-line-draw-animation
 Claudeで動くグラフを作る｜アーティファクトで数字を動かす | 動くグラフ | claude-animated-chart
 ChatGPTのカスタム指示で勉強の先生を作る | ChatGPT | chatgpt-study-tutor
