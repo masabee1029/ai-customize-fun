@@ -371,6 +371,21 @@
  },
  "a8_ads": [
   {
+   "name": "Winスクール（プログラミング講座）",
+   "note": "個人レッスンでプログラミングを学べる教室。無料カウンセリングあり",
+   "btn": "無料カウンセリングを見る",
+   "cats": [
+    "動くグラフ"
+   ],
+   "slugs": [
+    "claude-artifacts-howto"
+   ],
+   "asp": "a8",
+   "url": "https://px.a8.net/svt/ejp?a8mat=4BELTK+FNTMII+529E+5YJRM",
+   "beacon": "https://www12.a8.net/0.gif?a8mat=4BELTK+FNTMII+529E+5YJRM",
+   "banner_html": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BELTK+FNTMII+529E+5ZMCH\" rel=\"nofollow\">\n<img border=\"0\" width=\"300\" height=\"250\" alt=\"\" src=\"https://www28.a8.net/svt/bgt?aid=261021944947&wid=006&eno=01&mid=s00000023621001006000&mc=1\"></a>\n<img border=\"0\" width=\"1\" height=\"1\" src=\"https://www17.a8.net/0.gif?a8mat=4BELTK+FNTMII+529E+5ZMCH\" alt=\"\">"
+  },
+  {
    "name": "エックスサーバー",
    "note": "XServer APIで、Claudeとつないで使えるレンタルサーバー",
    "btn": "公式サイトを見る",
