@@ -16,7 +16,7 @@ ChatGPTに毎回「会社員です、丁寧な言葉で、結論から」と前�
 
 [[fig:chatgpt-instructions-business-1.png|カスタム指示を入れる場所の流れ。設定、個人設定、指示の欄、保存の順番|draw]]
 
-パソコン版（WebとDesktop）では、設定の「Personalization」から、「Custom instructions」の「ChatGPT」を選び、「ChatGPT instructions」の欄に書いて保存する、と案内されています。スマホ版は、設定の「Customize ChatGPT」から入ります（日本語表示では、名前が少し違うことがあります）。
+パソコン版（WebとDesktop）では、設定の「Personalization」から、「Custom instructions」の「ChatGPT」を選び、「ChatGPT instructions」の欄に書いて保存する、と案内されています。スマホ版は、設定の「Customize ChatGPT」から入ります（日本語表示では、名前が少し違うことがあります）。日本語の画面では、パソコン版は「パーソナライズ」→「カスタム指示」、スマホ版は「ChatGPT をカスタマイズ」と表示されます。
 
 | 見るところ | 公式ヘルプで確認できたこと |
 |---|---|

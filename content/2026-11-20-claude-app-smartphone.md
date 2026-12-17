@@ -23,7 +23,7 @@ Claudeのスマホアプリは、**iPhoneならApp Store、AndroidならPlay Sto
 | 対応バージョン | iOS 18.0以上（iPadOS 18.0以上） | Android 8.0以上 |
 | ホーム画面の部品（ウィジェット） | あり（iOS 18以上） | あり（Android 8.0以上） |
 
-iPhoneには、公式ヘルプによると「Claude by Anthropic」と「Claude for Intune」の2つのアプリがあります。Claude for Intuneは、会社がMicrosoft Intune（会社のスマホを管理する仕組み）で管理している法人向けのものです。会社から指示がない場合は、ふつうの「Claude by Anthropic」を選びます。会社のスマホに入れるなら、先に情シスの方に確かめるのが安心です。
+iPhoneには、公式ヘルプによると「Claude by Anthropic」と「Claude for Intune」の2つのアプリがあります。Claude for Intuneは、会社がMicrosoft Intune（会社のスマホを管理する仕組み）で管理している法人向けのものです。会社から指示がない場合は、ふつうの「Claude by Anthropic」を選びます。会社のスマホに入れるなら、先に情シス（情報システムの担当）の方に確かめるのが安心です。
 
 ストアでアプリが見つからない時は、公式ヘルプでは「対応していない地域・端末・OSのバージョンの可能性がある」と案内されています。スマホのOSを更新してから、もう一度探してみてください。
 
