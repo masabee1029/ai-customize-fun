@@ -7,7 +7,7 @@ category: 動くグラフ
 順位が入れかわるバーチャートレース（動くランキング）は、**時点ごとの数字を表にしてAIに渡し、「1つのHTMLで、順位が入れかわる棒グラフにして」と頼むだけ**で作れます。いちばん大事なのは、「数字は1つも変えないで」と必ず添えることです。
 まずは、このページで棒が動く様子を1つ見てみましょう。下の棒グラフは、画面に入ると左からのびていきます。
 
-[[chart:bar|ChatGPTのプロジェクトに入れられるファイル数|無料=5, Go・Plus=25, Pro・Businessなど=40|ファイル|OpenAI ヘルプセンター「Uploading files and audio to ChatGPT」より（2026年10月30日確認）]]
+[[chart:bar|ChatGPTのプロジェクトに入れられるファイル数|無料=5, Go・Plus=25, Pro・Businessなど=40|ファイル|OpenAI ヘルプセンター「Uploading files and audio to ChatGPT」「Projects in ChatGPT」より（2026年12月18日確認）。40はPro・Business・Enterprise・Edu]]
 
 棒がのびて数字が数え上がると、「無料と有料で8倍ちがう」ことが、表で読むより早く伝わりますね。バーチャートレースは、この棒グラフが時間とともに動き、順位まで入れかわっていくグラフです。
 
