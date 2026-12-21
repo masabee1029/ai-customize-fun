@@ -41,9 +41,7 @@
 済 折れ線グラフが描かれていくアニメーションをAIで作る | 動くグラフ | ai-line-draw-animation
 済 Claudeで動くグラフを作る｜アーティファクトで数字を動かす | 動くグラフ | claude-animated-chart
 済 ChatGPTのカスタム指示で勉強の先生を作る | ChatGPT | chatgpt-study-tutor
-# 2026-12-18: 下の1本は保留。カスタムGPTは2026-12-11に提供終了（公式ヘルプ確認）のため、「使い方」の記事は書けない。削除してよい
-GPTsの使い方｜無料で探して会話で呼び出す | ChatGPT | gpts-use-free
-月次報告の動くグラフをパワーポイントに入れる方法 | 動くグラフ | animated-chart-powerpoint
+済 月次報告の動くグラフをパワーポイントに入れる方法 | 動くグラフ | animated-chart-powerpoint
 済 Geminiのカスタマイズ｜保存された情報とパーソナル設定 | Gemini | gemini-customize
 Gemのおすすめの使い方と共有のやり方 | Gemini | gemini-gem-share
 家計簿を動くグラフにして家族で見る｜AIで作る家計のアニメーション | 動くグラフ | household-animated-chart
