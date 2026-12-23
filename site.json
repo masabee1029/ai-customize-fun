@@ -334,19 +334,6 @@
    "banner_html": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BELTL+BWSQI+50+7S2AYP\" rel=\"nofollow\">\n<img border=\"0\" width=\"300\" height=\"250\" alt=\"\" src=\"https://www27.a8.net/svt/bgt?aid=261021945020&wid=006&eno=01&mid=s00000000018047040000&mc=1\"></a>\n<img border=\"0\" width=\"1\" height=\"1\" src=\"https://www10.a8.net/0.gif?a8mat=4BELTL+BWSQI+50+7S2AYP\" alt=\"\">"
   },
   {
-   "name": "GMKtec（ミニPC）",
-   "note": "机に置ける小さなPCで、AIを使う1台をそろえる",
-   "btn": "公式ストアを見る",
-   "cats": [
-    "Gemini",
-    "Claude"
-   ],
-   "asp": "a8",
-   "url": "https://px.a8.net/svt/ejp?a8mat=4BENDR+7QRI2+5W12+5YRHE",
-   "beacon": "https://www11.a8.net/0.gif?a8mat=4BENDR+7QRI2+5W12+5YRHE",
-   "banner_html": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BENDR+7QRI2+5W12+5ZU29\" rel=\"nofollow\">\n<img border=\"0\" width=\"300\" height=\"250\" alt=\"\" src=\"https://www26.a8.net/svt/bgt?aid=261023967013&wid=006&eno=01&mid=s00000027479001007000&mc=1\"></a>\n<img border=\"0\" width=\"1\" height=\"1\" src=\"https://www16.a8.net/0.gif?a8mat=4BENDR+7QRI2+5W12+5ZU29\" alt=\"\">"
-  },
-  {
    "name": "Qualit（中古パソコン）",
    "note": "12か月保証つきの中古PCで、AI用の1台を安くそろえる",
    "btn": "中古PCを見る",
@@ -712,5 +699,90 @@
   "Gemini": "GeminiのGemの作り方（自分専用AI）",
   "Copilot": "Copilotのエージェントの作り方",
   "動くグラフ": "AIで作る動くグラフ（棒・数字・円・線）"
- }
+ },
+ "ads_off": [
+  {
+   "name": "GMKtec（ミニPC）",
+   "note": "机に置ける小さなPCで、AIを使う1台をそろえる",
+   "btn": "公式ストアを見る",
+   "cats": [
+    "Gemini",
+    "Claude"
+   ],
+   "asp": "a8",
+   "url": "https://px.a8.net/svt/ejp?a8mat=4BENDR+7QRI2+5W12+5YRHE",
+   "beacon": "https://www11.a8.net/0.gif?a8mat=4BENDR+7QRI2+5W12+5YRHE",
+   "banner_html": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BENDR+7QRI2+5W12+5ZU29\" rel=\"nofollow\">\n<img border=\"0\" width=\"300\" height=\"250\" alt=\"\" src=\"https://www26.a8.net/svt/bgt?aid=261023967013&wid=006&eno=01&mid=s00000027479001007000&mc=1\"></a>\n<img border=\"0\" width=\"1\" height=\"1\" src=\"https://www16.a8.net/0.gif?a8mat=4BENDR+7QRI2+5W12+5ZU29\" alt=\"\">"
+  }
+ ],
+ "ad_map": {
+  "ai-animated-chart": [
+   "Winスクール（プログラミング講座）"
+  ],
+  "ai-animated-donut": [
+   "Winスクール（プログラミング講座）"
+  ],
+  "ai-bar-chart-race": [
+   "Winスクール（プログラミング講座）"
+  ],
+  "ai-kpi-counter": [
+   "Winスクール（プログラミング講座）"
+  ],
+  "ai-line-draw-animation": [
+   "Winスクール（プログラミング講座）"
+  ],
+  "animated-chart-gallery": [
+   "Winスクール（プログラミング講座）"
+  ],
+  "animated-chart-powerpoint": [
+   "MiriCanvas（AIプレゼン）"
+  ],
+  "chatgpt-character": [
+   "ConoHa AI Canvas"
+  ],
+  "chatgpt-custom-instructions-length": [],
+  "chatgpt-custom-instructions-not-working": [],
+  "chatgpt-custom-instructions-template": [],
+  "chatgpt-custom-instructions-vs-memory": [],
+  "chatgpt-customize-howto": [],
+  "chatgpt-customize-smartphone": [],
+  "chatgpt-english-partner": [],
+  "chatgpt-hallucination-instructions": [],
+  "chatgpt-instructions-business": [
+   "Notta（AI文字起こし）"
+  ],
+  "chatgpt-nickname": [],
+  "chatgpt-projects": [],
+  "chatgpt-study-tutor": [],
+  "chatgpt-voice-customize": [],
+  "claude-animated-chart": [
+   "Winスクール（プログラミング講座）"
+  ],
+  "claude-app-smartphone": [],
+  "claude-artifacts-howto": [
+   "Winスクール（プログラミング講座）"
+  ],
+  "claude-connectors": [],
+  "claude-customize-howto": [],
+  "claude-excel": [],
+  "claude-howto-beginner": [],
+  "claude-memory-howto": [],
+  "claude-project-instructions-template": [],
+  "claude-projects-howto": [],
+  "claude-projects-trouble": [],
+  "claude-report-summary": [
+   "Notta（AI文字起こし）"
+  ],
+  "claude-skills-howto": [],
+  "claude-styles": [],
+  "claude-xserver-connector": [
+   "エックスサーバー"
+  ],
+  "copilot-agent-howto": [],
+  "gemini-customize": [],
+  "gemini-gem-howto": [],
+  "gemini-gem-share": [],
+  "gpts-howto": []
+ },
+ "_ad_map_note": "記事ごとに出す広告（name をそのまま、出す順）。[] は出さない。新しい記事を足したら必ず 1 行足す。選び方: 読む人の困りごとを、その広告が解くか。もう持っている物・お金を減らしたい人への買い物・心配を増やす物は出さない"
 }
