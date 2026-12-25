@@ -44,7 +44,7 @@
 済 月次報告の動くグラフをパワーポイントに入れる方法 | 動くグラフ | animated-chart-powerpoint
 済 Geminiのカスタマイズ｜保存された情報とパーソナル設定 | Gemini | gemini-customize
 済 Gemのおすすめの使い方と共有のやり方 | Gemini | gemini-gem-share
-家計簿を動くグラフにして家族で見る｜AIで作る家計のアニメーション | 動くグラフ | household-animated-chart
+済 家計簿を動くグラフにして家族で見る｜AIで作る家計のアニメーション | 動くグラフ | household-animated-chart
 文字が動くキネティックタイポグラフィをAIで作る | 動くグラフ | ai-kinetic-typography
 Copilotのカスタマイズ｜Microsoft 365の自分用設定 | Copilot | copilot-customize
 AIの画像でキャラクターの見た目をそろえるコツ | 楽しみ方 | ai-image-character-consistent
