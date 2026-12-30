@@ -19,7 +19,7 @@ category: ChatGPT
 | ブラウザ・パソコンのアプリ | 設定 → パーソナライズ → カスタム指示 → ChatGPT の欄に書いて保存 |
 | スマホ（iOS・Android） | 設定 → ChatGPTをカスタマイズ。「カスタマイズを有効にする」をオンにして、カスタム指示の欄に書く |
 
-文字数の上限は、**無料プランとGoプランが1,500文字、Plus・Pro・Business・Enterprise・Educationが5,000文字**と公式に書かれています。先生の設定は、数行で足ります。1,500文字でも十分です。
+文字数の上限は、**無料プランとGoプランが1,500文字、Plus・Pro・Business・Enterprise・Educationが5,000文字**と公式に書かれています。先生の設定は、数行で足ります。1,500文字でも十分です。無料版で会話できる回数の考え方は、[ChatGPT無料版の制限と上限](https://masabee1029.github.io/ai-free-vs-paid/articles/chatgpt-free-limits.html)にまとめています。
 
 また、「カスタマイズを有効にする」のスイッチをオフにすると、**書いた内容は残したまま、使わない状態にできる**と案内されています。気分を変えたいときに便利です。細かい書き方は[カスタム指示の文字数と書き方](chatgpt-custom-instructions-length.html)でも紹介しています。
 
