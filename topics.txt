@@ -47,7 +47,7 @@
 済 家計簿を動くグラフにして家族で見る｜AIで作る家計のアニメーション | 動くグラフ | household-animated-chart
 済 文字が動くキネティックタイポグラフィをAIで作る | 動くグラフ | ai-kinetic-typography
 済 Copilotのカスタマイズ｜Microsoft 365の自分用設定 | Copilot | copilot-customize
-AIの画像でキャラクターの見た目をそろえるコツ | 楽しみ方 | ai-image-character-consistent
+済 AIの画像でキャラクターの見た目をそろえるコツ | 楽しみ方 | ai-image-character-consistent
 動くグラフを動画（MP4）にしてSNSに載せる方法 | 動くグラフ | animated-chart-to-video
 自分専用のAIを無料で作る方法を4つのAIで比べる | 楽しみ方 | ai-my-own-free
 AIで自分だけのクイズや脳トレを作って遊ぶ | 楽しみ方 | ai-quiz-play
